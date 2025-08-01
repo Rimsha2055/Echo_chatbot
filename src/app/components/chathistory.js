@@ -256,7 +256,8 @@ const ChatHistory = () => {
 
     const fetchChatSessions = async () => {
       try {
-        const res = await fetch(`https://ecochatbot-production.up.railway.app/chat-sessions/${userId}`);
+        const res = await fetch(`http://13.60.233.194:8010/chat-sessions/${userId}`);
+
         const data = await res.json();
         
         // Sort chat sessions in descending order (newest first)

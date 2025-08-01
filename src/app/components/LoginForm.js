@@ -39,7 +39,7 @@ function LoginForm({ locale = 'he' }) {
       formBody.append('password', password);
       formBody.append('grant_type', 'password'); // ✅ optional, but standard
 
-      const response = await fetch('https://ecochatbot-production.up.railway.app/login', {
+      const response = await fetch('http://13.60.233.194:8010/login', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/x-www-form-urlencoded',

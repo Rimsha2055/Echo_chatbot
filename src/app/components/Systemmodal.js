@@ -11,7 +11,7 @@ export default function SystemPromptModal({ isOpen, onClose }) {
     try {
       const token = localStorage.getItem("access_token");
       const res = await axios.get(
-        'https://ecochatbot-production.up.railway.app/business-service/system-prompt',
+        'http://13.60.233.194:8010/business-service/system-prompt',
         {
           headers: {
             Authorization: `Bearer ${token}`,

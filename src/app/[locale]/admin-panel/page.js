@@ -54,7 +54,7 @@ export default function ServicesAdminPage() {
         const token = localStorage.getItem("access_token");
 
         const response = await fetch(
-          "https://ecochatbot-production.up.railway.app/business-service",
+          "http://13.60.233.194:8010/business-service",
           {
             headers: {
               "Content-Type": "application/json",

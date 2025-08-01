@@ -34,7 +34,7 @@ export default function SignUpForm({ locale }) {
     try {
       const formattedPhone = `${countryCode.replace('+', '')}${phoneNumber}`;
 
-      const response = await fetch('https://ecochatbot-production.up.railway.app/signup', {
+     const response = await fetch('http://13.60.233.194:8010/signup',{
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
